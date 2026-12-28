@@ -1,0 +1,97 @@
+{
+  "name": "dsh-native-billion-context",
+  "version": "0.3.6",
+  "description": "Native in-process context folding for DeepSeek Harness: model-driven checkpoints, deterministic auto-fold, full-history retrieval, and fork-safe media.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./package.json": "./package.json",
+    "./client": "./client.js",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "dist",
+    "client.js",
+    "cordis.patch.yml",
+    "docs",
+    "locale",
+    "icon.svg",
+    "LICENSE",
+    "NOTICE",
+    "README.md",
+    "README.zh.md"
+  ],
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "context-compression",
+    "compaction",
+    "context-folding",
+    "agent"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sukirk/dsh-native-billion-context.git"
+  },
+  "homepage": "https://github.com/sukirk/dsh-native-billion-context#readme",
+  "bugs": {
+    "url": "https://github.com/sukirk/dsh-native-billion-context/issues"
+  },
+  "author": "sukirk",
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-chat",
+        "@deepseek-ai/dsh-client-ui-primitives"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.2.3-alpha.4 <0.4.0-0"
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "prepack": "npm run build"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.2.0-alpha.3",
+    "@deepseek-ai/dsh-agent": ">=0.2.3-alpha.4 <0.4.0-0",
+    "@deepseek-ai/dsh-compaction": ">=0.2.3-alpha.4 <0.4.0-0",
+    "@deepseek-ai/dsh-llm": ">=0.2.3-alpha.4 <0.4.0-0",
+    "@deepseek-ai/dsh-session": ">=0.2.3-alpha.4 <0.4.0-0",
+    "@deepseek-ai/dsh-tools": ">=0.2.3-alpha.4 <0.4.0-0"
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "3.20.0",
+    "acp-kernel": "0.0.101"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "4.2.0",
+    "@deepseek-ai/dsh-agent": "0.3.0-rc.1",
+    "@deepseek-ai/dsh-compaction": "0.3.0-rc.1",
+    "@deepseek-ai/dsh-llm": "0.3.0-rc.1",
+    "@deepseek-ai/dsh-session": "0.3.0-rc.1",
+    "@deepseek-ai/dsh-session-data": "0.3.0-rc.1",
+    "@deepseek-ai/dsh-session-store": "0.3.0-rc.1",
+    "@deepseek-ai/dsh-tools": "0.3.0-rc.1",
+    "@types/node": "^22.0.0",
+    "tsup": "^8.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 880" width="1200" height="880" role="img" aria-labelledby="arch-title arch-desc">
+  <title id="arch-title">Model-driven hierarchical context folding as a DSH native CompactionEngine</title>
+  <desc id="arch-desc">An in-process DeepSeek Harness compaction engine writes durable checkpoints to an append-only session log. The visible surface is derived from the log; retrieval, web preview, resume and fork all read the same log.</desc>
+  <defs>
+    <linearGradient id="page" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fbff"/>
+      <stop offset="1" stop-color="#eef7ff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="0%" r="70%">
+      <stop offset="0" stop-color="#99f6e4" stop-opacity=".34"/>
+      <stop offset=".55" stop-color="#60a5fa" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#60a5fa" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#cbd5e1" stroke-opacity=".28" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0f172a" flood-opacity=".10"/>
+    </filter>
+    <filter id="shadow-sm" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="7" flood-color="#0f172a" flood-opacity=".08"/>
+    </filter>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10Z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10Z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10Z" fill="#4338ca"/>
+    </marker>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10Z" fill="#64748b"/>
+    </marker>
+    <style>
+      .sans { font-family: 'Noto Sans CJK SC', 'Noto Sans SC', 'DejaVu Sans', sans-serif; }
+      .title { font-size: 26px; font-weight: 800; fill: #0b1f3a; letter-spacing: -.4px; }
+      .subtitle { font-size: 14px; fill: #4b5f7a; }
+      .card-title { font-size: 17px; font-weight: 750; fill: #0f172a; }
+      .card-sub { font-size: 12px; fill: #64748b; }
+      .body { font-size: 13px; fill: #334155; }
+      .body-soft { font-size: 12px; fill: #64748b; }
+      .tiny { font-size: 11px; fill: #64748b; }
+      .mono { font-family: 'SF Mono', 'JetBrains Mono', 'DejaVu Sans Mono', monospace; }
+      .chip { font-size: 11.5px; fill: #0f172a; }
+      .pill { font-size: 11px; font-weight: 700; fill: #334155; }
+      .label { font-size: 11.5px; fill: #475569; }
+      .white { fill: #ffffff; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="880" fill="url(#page)"/>
+  <rect width="1200" height="880" fill="url(#grid)"/>
+  <rect width="1200" height="420" fill="url(#glow)"/>
+
+  <!-- Header -->
+  <text class="sans title" x="48" y="52">Model-driven hierarchical context folding as a DSH native CompactionEngine</text>
+  <text class="sans subtitle" x="48" y="79">One append-only log. A derived surface. Originals stay one retrieval call away.</text>
+  <!-- Main panel -->
+  <rect x="28" y="104" width="1144" height="720" rx="28" fill="#ffffff" stroke="#e2e8f0" filter="url(#shadow)"/>
+
+  <!-- Top label -->
+  <text class="sans mono" x="80" y="140" font-size="10.5" font-weight="700" fill="#94a3b8" letter-spacing="1.4">WRITE PATH</text>
+
+  <!-- Agent loop -->
+  <rect x="80" y="152" width="400" height="135" rx="20" fill="#f8fbff" stroke="#bfdbfe" stroke-width="1.5" filter="url(#shadow-sm)"/>
+  <circle cx="108" cy="181" r="12" fill="#2563eb"/>
+  <path d="M101 181h14M109 175l6 6-6 6" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="sans card-title" x="130" y="187">Agent loop</text>
+  <text class="sans body" x="100" y="217">Builds the next request from the visible surface.</text>
+  <text class="sans body" x="100" y="240">Model + tools add turn events; consumed</text>
+  <text class="sans body" x="100" y="260">ranges become candidates for a fold.</text>
+  <rect x="100" y="271" width="86" height="7" rx="3.5" fill="#bfdbfe"/>
+
+  <!-- Arrow Agent to Engine -->
+  <path d="M480 219H552" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow-blue)"/>
+  <text class="sans label" x="516" y="204" text-anchor="middle">calls · thresholds</text>
+
+  <!-- Engine -->
+  <rect x="560" y="152" width="560" height="135" rx="20" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.5" filter="url(#shadow-sm)"/>
+  <circle cx="588" cy="181" r="12" fill="#0f766e"/>
+  <path d="M581 176c7-5 14-5 19 0M580 183c8 5 16 5 24 0M584 190c4 2 8 2 12 0" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+  <text class="sans card-title" x="610" y="187">dsh-native-billion-context</text>
+  <text class="sans card-sub" x="1000" y="187" text-anchor="end">in-process</text>
+  <g>
+    <rect x="580" y="205" width="132" height="28" rx="14" fill="#ffffff" stroke="#99f6e4"/>
+    <text class="sans chip" x="646" y="223" text-anchor="middle">select range</text>
+    <path d="M714 219h30" fill="none" stroke="#14b8a6" stroke-width="1.6" marker-end="url(#arrow-teal)"/>
+    <rect x="748" y="205" width="166" height="28" rx="14" fill="#ffffff" stroke="#99f6e4"/>
+    <text class="sans chip" x="831" y="223" text-anchor="middle">compile checkpoint</text>
+    <path d="M916 219h30" fill="none" stroke="#14b8a6" stroke-width="1.6" marker-end="url(#arrow-teal)"/>
+    <rect x="950" y="205" width="150" height="28" rx="14" fill="#ffffff" stroke="#99f6e4"/>
+    <text class="sans chip" x="1025" y="223" text-anchor="middle">write transaction</text>
+  </g>
+  <text class="sans body-soft" x="580" y="258">triggers: compress tool · autoFold at 90% · /compact · overflow recovery</text>
+
+  <!-- Arrow Engine to Log -->
+  <path d="M820 287V342" fill="none" stroke="#0f766e" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <rect x="832" y="300" width="142" height="22" rx="11" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text class="sans label" x="903" y="315" text-anchor="middle" fill="#0f766e">durable transaction</text>
+
+  <!-- Session log band -->
+  <rect x="80" y="350" width="1040" height="145" rx="22" fill="#f5f3ff" stroke="#c7d2fe" stroke-width="1.5" filter="url(#shadow-sm)"/>
+  <circle cx="108" cy="380" r="12" fill="#4f46e5"/>
+  <path d="M101 378h14M101 382h14M101 386h14" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+  <text class="sans card-title" x="130" y="386">Session log</text>
+  <text class="sans card-sub" x="248" y="386">append-only · originals are never deleted</text>
+  <text class="sans body-soft" x="1000" y="386" text-anchor="end">event sequence →</text>
+  <g>
+    <rect x="100" y="402" width="128" height="28" rx="14" fill="#ede9fe" stroke="#c4b5fd"/>
+    <text class="sans chip" x="164" y="420" text-anchor="middle">original events</text>
+    <path d="M230 416h26" fill="none" stroke="#8b5cf6" stroke-width="1.4" marker-end="url(#arrow-indigo)" opacity=".55"/>
+    <rect x="260" y="402" width="140" height="28" rx="14" fill="#ede9fe" stroke="#c4b5fd"/>
+    <text class="sans chip mono" x="330" y="420" text-anchor="middle">compaction/start</text>
+    <path d="M402 416h26" fill="none" stroke="#8b5cf6" stroke-width="1.4" marker-end="url(#arrow-indigo)" opacity=".55"/>
+    <rect x="432" y="402" width="148" height="28" rx="14" fill="#ede9fe" stroke="#c4b5fd"/>
+    <text class="sans chip mono" x="506" y="420" text-anchor="middle">summary + ledger</text>
+    <path d="M582 416h26" fill="none" stroke="#8b5cf6" stroke-width="1.4" marker-end="url(#arrow-indigo)" opacity=".55"/>
+    <rect x="612" y="402" width="132" height="28" rx="14" fill="#ede9fe" stroke="#c4b5fd"/>
+    <text class="sans chip" x="678" y="420" text-anchor="middle">replacement</text>
+    <path d="M746 416h26" fill="none" stroke="#8b5cf6" stroke-width="1.4" marker-end="url(#arrow-indigo)" opacity=".55"/>
+    <rect x="776" y="402" width="146" height="28" rx="14" fill="#ede9fe" stroke="#c4b5fd"/>
+    <text class="sans chip mono" x="849" y="420" text-anchor="middle">compaction/end</text>
+    <path d="M924 416h26" fill="none" stroke="#8b5cf6" stroke-width="1.4" marker-end="url(#arrow-indigo)" opacity=".55"/>
+    <rect x="954" y="402" width="142" height="28" rx="14" fill="#ede9fe" stroke="#c4b5fd"/>
+    <text class="sans chip" x="1025" y="420" text-anchor="middle">original events</text>
+  </g>
+  <text class="sans body-soft" x="100" y="461">The visible surface is a deterministic fold of this log. Checkpoints store seq pointers and media references; the originals remain indexed.</text>
+  <text class="sans body-soft" x="100" y="480">No synthetic events. Every fold is inspectable in the session log and replayable in a child session.</text>
+
+  <!-- Read bus -->
+  <path d="M600 495V530" fill="none" stroke="#64748b" stroke-width="1.6"/>
+  <path d="M203 530H997" fill="none" stroke="#64748b" stroke-width="1.6"/>
+  <path d="M203 530V578" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow-gray)"/>
+  <path d="M468 530V578" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow-gray)"/>
+  <path d="M733 530V578" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow-gray)"/>
+  <path d="M997 530V578" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow-gray)"/>
+  <rect x="580" y="518" width="72" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+  <text class="sans label" x="616" y="532" text-anchor="middle">read / replay</text>
+
+  <!-- Bottom cards -->
+  <g>
+    <rect x="80" y="585" width="245" height="150" rx="18" fill="#fffbeb" stroke="#fde68a" stroke-width="1.5" filter="url(#shadow-sm)"/>
+    <circle cx="103" cy="609" r="9" fill="#d97706"/>
+    <path d="M98 609l3 3 5-6" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="sans card-title" x="120" y="614">Visible surface</text>
+    <text class="sans body" x="98" y="642">Derived fold of the log.</text>
+    <text class="sans body" x="98" y="662">Owns what the next model</text>
+    <text class="sans body" x="98" y="680">request sees.</text>
+    <text class="sans body-soft" x="98" y="706">originals + checkpoints</text>
+
+    <rect x="345" y="585" width="245" height="150" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" filter="url(#shadow-sm)"/>
+    <circle cx="368" cy="609" r="9" fill="#64748b"/>
+    <path d="M363 607h10M363 612h10" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+    <text class="sans card-title" x="385" y="614">Retrieval tools</text>
+    <text class="sans mono" x="363" y="642" font-size="11.5" fill="#334155">compress preview · folded index</text>
+    <text class="sans mono" x="363" y="662" font-size="11.5" fill="#334155">search_context · passages</text>
+    <text class="sans mono" x="363" y="682" font-size="11.5" fill="#334155">decompress({seq, query})</text>
+    <text class="sans mono" x="363" y="702" font-size="11.5" fill="#334155">grep_context · exact count</text>
+
+    <rect x="610" y="585" width="245" height="150" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" filter="url(#shadow-sm)"/>
+    <circle cx="633" cy="609" r="9" fill="#64748b"/>
+    <path d="M629 606h8v6h-8zM631 609h4" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+    <text class="sans card-title" x="650" y="614">Web chat</text>
+    <text class="sans body" x="628" y="642">Inline Markdown summary</text>
+    <text class="sans body" x="628" y="662">on “上下文已压缩”.</text>
+    <text class="sans body" x="628" y="682">Batch → one row via</text>
+    <text class="sans body" x="628" y="702">the durable batchId.</text>
+
+    <rect x="875" y="585" width="245" height="150" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" filter="url(#shadow-sm)"/>
+    <circle cx="898" cy="609" r="9" fill="#64748b"/>
+    <path d="M894 609c2-3 5-3 8 0M894 612c2 2 5 2 8 0" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/>
+    <text class="sans card-title" x="915" y="614">Resume &amp; fork</text>
+    <text class="sans body" x="893" y="642">Replay the same surface.</text>
+    <text class="sans body" x="893" y="662">Early-boundary fork</text>
+    <text class="sans body" x="893" y="680">materializes safe blocks.</text>
+    <text class="sans body-soft" x="893" y="706">media by attachment ref</text>
+  </g>
+
+  <!-- Feedback rail from visible surface back to agent loop -->
+  <path d="M80 660H50V219H76" fill="none" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="6 6" marker-end="url(#arrow-blue)" opacity=".8"/>
+  <text class="sans label" x="44" y="438" text-anchor="middle" transform="rotate(-90 44 438)">next request</text>
+
+  <!-- Invariants and legend -->
+  <path d="M80 752H1120" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="sans" x="80" y="775" font-size="11" fill="#475569" letter-spacing=".3"><tspan font-weight="700" fill="#0f766e">INVARIANTS</tspan>   system head protected  ·  tool-call/result pairs stay balanced  ·  latest turn retained  ·  current instruction rows protected</text>
+  <text class="sans tiny" x="80" y="800">solid = write path   ·   dashed = read / feedback   ·   no network hop between engine and log</text>
+  <text class="sans tiny" x="1120" y="800" text-anchor="end">dsh-native-billion-context · MIT</text>
+
+  <!-- Footer -->
+  <text class="sans subtitle" x="48" y="858" font-size="12" fill="#64748b">A native ctx.compaction backend for DeepSeek Harness. Model-written summaries; deterministic checkpoints; originals always recoverable.</text>
+</svg>

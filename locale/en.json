@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Native Billion Context",
+    "description": "Native context folding for DeepSeek Harness: durable checkpoints, deterministic auto-fold, full-history retrieval, and fork-safe media."
+  }
+}

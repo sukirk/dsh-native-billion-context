@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+
+# build and test artifacts
+*.tsbuildinfo
+coverage/
+
+# release/runtime artifacts
+*.tgz
+*.log
+
+# local runtime data, credentials and editor state
+.dsh/
+.env
+.env.*
+.npmrc
+*.pem
+*.key
+*.p12
+*.local
+.DS_Store
+.vscode/
+.idea/

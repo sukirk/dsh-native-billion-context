@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Native Billion Context — Fold Stack logo">
+  <defs>
+    <linearGradient id="fs-bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0B1E3F"/>
+      <stop offset=".55" stop-color="#123F7E"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="fs-top" x1="16" y1="19" x2="48" y2="27" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DBEAFE"/>
+    </linearGradient>
+    <linearGradient id="fs-mid" x1="22" y1="30" x2="42" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#BFDBFE"/>
+      <stop offset="1" stop-color="#60A5FA"/>
+    </linearGradient>
+    <linearGradient id="fs-core" x1="28" y1="41" x2="37" y2="53" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E0F2FE"/>
+    </linearGradient>
+    <filter id="fs-shadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="1.3" result="blur"/>
+      <feOffset in="blur" dx="0" dy="1.5" result="offset"/>
+      <feComponentTransfer in="offset" result="shadow"><feFuncA type="linear" slope=".35"/></feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#fs-bg)"/>
+  <rect x="2.5" y="2.5" width="59" height="59" rx="15.5" fill="none" stroke="#DBEAFE" stroke-opacity=".18"/>
+  <g fill="none" stroke="#93C5FD" stroke-linecap="round" stroke-linejoin="round" opacity=".72">
+    <path d="M12.5 17.5 19.5 32l-7 14.5" stroke-width="2.6"/>
+    <path d="M51.5 17.5 44.5 32l7 14.5" stroke-width="2.6"/>
+  </g>
+  <rect x="16" y="19" width="32" height="8" rx="4" fill="url(#fs-top)" filter="url(#fs-shadow)"/>
+  <rect x="22" y="30" width="20" height="8" rx="4" fill="url(#fs-mid)" filter="url(#fs-shadow)"/>
+  <path d="M32 41.5 37.5 47 32 52.5 26.5 47Z" fill="url(#fs-core)" filter="url(#fs-shadow)"/>
+  <path d="m30.2 46.8 1.5 1.5 3-3.1" fill="none" stroke="#1D4ED8" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

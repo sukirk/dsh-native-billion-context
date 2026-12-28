@@ -1,0 +1,13 @@
+# dsh-native-billion-context bundle layer.
+#
+# The host's compaction backend and this engine both register ctx.compaction in
+# the same realm; only one provider per realm is allowed. Replace the top-level
+# dsh-base row. Web's own agent presets keep their realm-local fallback.
+- id: compaction-basic
+  disabled: true
+
+# /compact calls ctx.compaction.compactNow, which this engine implements.
+- insert:
+    - id: compaction-billion-context
+      name: dsh-native-billion-context
+      config: {}

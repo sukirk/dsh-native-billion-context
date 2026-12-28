@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Native Billion Context（原生上下文折叠）",
+    "description": "DeepSeek Harness 原生上下文折叠：持久化检查点、确定性自动折叠、全历史检索，以及可随 fork 继承的多模态内容。"
+  }
+}
